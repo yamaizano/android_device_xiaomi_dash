@@ -9,6 +9,7 @@ import android.content.BroadcastReceiver
 import android.content.Context
 import android.content.Intent
 import android.util.Log
+import com.xiaomi.settings.display.ColorService
 
 class BootCompletedReceiver : BroadcastReceiver() {
 
@@ -24,6 +25,8 @@ class BootCompletedReceiver : BroadcastReceiver() {
     }
 
     private fun onLockedBootCompleted(context: Context) {
+        // Display
+        ColorService.startService(context)
     }
 
     companion object {
