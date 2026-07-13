@@ -209,5 +209,8 @@ WIFI_HIDL_UNIFIED_SUPPLICANT_SERVICE_RC_ENTRY := true
 WIFI_FEATURE_HOSTAPD_11AX := true
 WIFI_FEATURE_SUPPLICANT_11AX := true
 
+# Game Turbo
+include packages/apps/NotGameTurbo/BoardConfig.mk
+
 # Inherit the proprietary files
 include vendor/xiaomi/dash/BoardConfigVendor.mk
