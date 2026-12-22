@@ -42,6 +42,7 @@ ftdi_sio.ko
 ptp.ko
 ptp_kvm.ko
 pps_core.ko
+pwrseq-core.ko
 hci_uart.ko
 btsdio.ko
 btbcm.ko
@@ -61,6 +62,7 @@ l2tp_ppp.ko
 tipc.ko
 diag.ko
 rfkill.ko
+netfs.ko
 9pnet.ko
 9pnet_fd.ko
 6lowpan.ko
