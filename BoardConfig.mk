@@ -58,6 +58,7 @@ BOARD_BOOTCONFIG += androidboot.hypervisor.protected_vm.supported=1
 BOARD_KERNEL_CMDLINE += bootopt=64S3,32N2,64N2
 BOARD_KERNEL_CMDLINE += kasan=off
 BOARD_KERNEL_CMDLINE += rcupdate.rcu_expedited=1 rcutree.enable_rcu_lazy
+BOARD_KERNEL_CMDLINE += android_arch_task_struct_size=512
 
 BOARD_INIT_BOOT_HEADER_VERSION := 4
 
@@ -77,11 +78,11 @@ BOARD_KERNEL_IMAGE_NAME := Image.lz4
 BOARD_USES_GENERIC_KERNEL_IMAGE := true
 BOARD_INCLUDE_DTB_IN_BOOTIMG := true
 
-TARGET_KERNEL_VERSION := 6.6
+TARGET_KERNEL_VERSION := 6.12
 TARGET_KERNEL_PLATFORM_TARGET := kernel
-TARGET_KERNEL_SOURCE := kernel_device_modules-6.6
+TARGET_KERNEL_SOURCE := kernel_device_modules-6.12
 TARGET_KERNEL_NO_GCC := true
-BUILD_BROKEN_SRC_DIR_RW_ALLOWLIST += $(realpath kernel/platform/kernel-6.6)
+BUILD_BROKEN_SRC_DIR_RW_ALLOWLIST += $(realpath kernel/platform/kernel-6.12)
 
 BOOT_KERNEL_MODULES := $(strip $(shell cat $(DEVICE_PATH)/modules/vendor_boot.modules.load))
 RECOVERY_KERNEL_MODULES := $(BOOT_KERNEL_MODULES)
