@@ -261,9 +261,9 @@ vendor_ramdisk/wl2868c.ko
 vendor_ramdisk/wlan_page_pool.ko
 vendor_ramdisk/xhci-mtk-hcd-v2.ko
 vendor_ramdisk/xiaomi_touch_dash.ko
-vendor_ramdisk/zram.ko
-vendor_ramdisk/zsmalloc.ko
+zram.ko
+zsmalloc.ko
 vendor_ramdisk/ufs_wlun_bootstrap.ko
-vendor_ramdisk/bluetooth.ko
-vendor_ramdisk/libarc4.ko
-vendor_ramdisk/rfkill.ko
+bluetooth.ko
+libarc4.ko
+rfkill.ko
