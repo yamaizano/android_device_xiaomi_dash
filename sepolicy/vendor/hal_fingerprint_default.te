@@ -16,6 +16,7 @@ rw_dir_file(hal_fingerprint_default, vendor_sysfs_displayfeature)
 rw_dir_file(hal_fingerprint_default, vendor_fingerprint_sysfs)
 
 r_dir_file(hal_fingerprint_default, vendor_sysfs_touch)
+get_prop(hal_fingerprint_default, vendor_touch_hostprocess_prop)
 set_prop(hal_fingerprint_default, vendor_fingerprint_prop)
 
 allow init fpsensor_socket:sock_file create_file_perms;

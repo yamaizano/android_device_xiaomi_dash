@@ -1,1 +1,1 @@
-allow uart_launcher sysfs_dt_firmware_android:dir search;
+r_dir_file(uart_launcher, sysfs_dt_firmware_android)

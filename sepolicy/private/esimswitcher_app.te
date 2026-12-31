@@ -6,6 +6,9 @@ app_domain(esimswitcher_app)
 allow esimswitcher_app activity_service:service_manager find;
 allow esimswitcher_app activity_task_service:service_manager find;
 allow esimswitcher_app audio_service:service_manager find;
+allow esimswitcher_app content_capture_service:service_manager find;
+allow esimswitcher_app gpu_service:service_manager find;
+allow esimswitcher_app legacy_permission_service:service_manager find;
 allow esimswitcher_app netstats_service:service_manager find;
 allow esimswitcher_app radio_service:service_manager find;
 allow esimswitcher_app voiceinteraction_service:service_manager find;

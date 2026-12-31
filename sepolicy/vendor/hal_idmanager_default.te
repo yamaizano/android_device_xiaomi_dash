@@ -30,3 +30,4 @@ get_prop(hal_idmanager_default, boot_status_prop)
 set_prop(hal_idmanager_default, vendor_idmanager_prop)
 
 binder_call(hal_idmanager_default, hal_hypsys_vendor)
+allow hal_idmanager_default hal_hypsys_vendor_service:service_manager find;
