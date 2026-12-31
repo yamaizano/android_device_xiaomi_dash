@@ -45,6 +45,11 @@ genfscon sysfs /devices/platform/soc/11f01000.i2c/i2c-5/5-0034/11f01000.i2c:mt63
 genfscon sysfs /devices/platform/soc/11f01000.i2c/i2c-5/5-0034/11f01000.i2c:mt6375@34:mtk_gauge/power_supply/ u:object_r:sysfs_batteryinfo:s0
 genfscon sysfs /devices/platform/soc/11f04000.i2c/i2c-12/12-0055/power_supply/ u:object_r:sysfs_batteryinfo:s0
 
+# Block
+genfscon sysfs /devices/platform/soc/16810000.ufshci/host0/target0:0:0/0:0:0:0/block/sda u:object_r:sysfs_devices_block:s0
+genfscon sysfs /devices/platform/soc/16810000.ufshci/host0/target0:0:0/0:0:0:1/block/sdb u:object_r:sysfs_devices_block:s0
+genfscon sysfs /devices/platform/soc/16810000.ufshci/host0/target0:0:0/0:0:0:2/block/sdc u:object_r:sysfs_devices_block:s0
+
 # DisplayFeature
 genfscon sysfs /devices/virtual/mi_display/disp_feature/disp-DSI-0 u:object_r:vendor_sysfs_displayfeature:s0
 
@@ -112,6 +117,7 @@ genfscon sysfs /devices/platform/1c01a000.spmi/spmi-0/0-06/wakeup u:object_r:sys
 genfscon sysfs /devices/platform/1c01a000.spmi/spmi-0/0-07/wakeup u:object_r:sysfs_wakeup:s0
 genfscon sysfs /devices/platform/1c01a000.spmi/spmi-0/0-08/wakeup u:object_r:sysfs_wakeup:s0
 genfscon sysfs /devices/platform/1c01a000.spmi/spmi-0/0-09/mt6685-rtc/rtc/rtc0/alarmtimer.0.auto/wakeup u:object_r:sysfs_wakeup:s0
+genfscon sysfs /devices/platform/1c01a000.spmi/spmi-0/0-09/mt6685-rtc/rtc/rtc0/alarmtimer.1.auto/wakeup u:object_r:sysfs_wakeup:s0
 genfscon sysfs /devices/platform/1c01a000.spmi/spmi-0/0-09/mt6685-rtc/wakeup u:object_r:sysfs_wakeup:s0
 genfscon sysfs /devices/platform/1c01a000.spmi/spmi-0/0-0e/1c01a000.spmi:mt6379@e:adc/wakeup u:object_r:sysfs_wakeup:s0
 genfscon sysfs /devices/platform/1c01a000.spmi/spmi-0/0-0e/1c01a000.spmi:mt6379@e:auxadc/wakeup u:object_r:sysfs_wakeup:s0
@@ -135,22 +141,22 @@ genfscon sysfs /devices/platform/soc/11280000.i2c/i2c-5/5-0034/11280000.i2c:mt63
 genfscon sysfs /devices/platform/soc/11280000.i2c/i2c-5/5-0034/11280000.i2c:mt6375@34:tcpc/tcpc/type_c_port0/wakeup u:object_r:sysfs_wakeup:s0
 genfscon sysfs /devices/platform/soc/11f00000.i2c/i2c-5/5-0034/mt6360-chg.1.auto/power_supply/primary_chg/wakeup25 u:object_r:sysfs_wakeup:s0
 genfscon sysfs /devices/platform/soc/11f02000.i2c/i2c-10/10-0053/rt9490-chg.1.auto/power_supply/primary_chg/wakeup u:object_r:sysfs_wakeup:s0
+genfscon sysfs /devices/platform/soc/120a0000.i2c/i2c-5/5-006c/power_supply/cp_standalone/wakeup u:object_r:sysfs_wakeup:s0
 genfscon sysfs /devices/platform/soc/120a0000.i2c/i2c-5/5-006e/power_supply/cp_master/wakeup u:object_r:sysfs_wakeup:s0
 genfscon sysfs /devices/platform/soc/13150000.i2c/i2c-3/3-0028/wakeup u:object_r:sysfs_wakeup:s0
+genfscon sysfs /devices/platform/soc/13150000.i2c/i2c-3/3-004e/tcpc/type_c_port1/wakeup u:object_r:sysfs_wakeup:s0
+genfscon sysfs /devices/platform/soc/13150000.i2c/i2c-3/3-0072/power_supply/sc2201/wakeup u:object_r:sysfs_wakeup:s0
 genfscon sysfs /devices/platform/soc/13190000.i2c/i2c-10/10-0055/power_supply/bms/wakeup u:object_r:sysfs_wakeup:s0
 genfscon sysfs /devices/platform/soc/13930000.i2c/i2c-1/1-006b/wakeup u:object_r:sysfs_wakeup:s0
 genfscon sysfs /devices/platform/soc/139b0000.i2c/i2c-2/2-0010/wakeup u:object_r:sysfs_wakeup:s0
 genfscon sysfs /devices/platform/soc/13a30000.i2c/i2c-4/4-0010/wakeup u:object_r:sysfs_wakeup:s0
 genfscon sysfs /devices/platform/soc/13bb0000.i2c/i2c-9/9-0010/wakeup u:object_r:sysfs_wakeup:s0
 genfscon sysfs /devices/platform/soc/161d0000.spi6/spi_master/spi6/spi6.0/wakeup u:object_r:sysfs_wakeup:s0
+genfscon sysfs /devices/platform/soc/16200000.i2c/i2c-11/11-0055/power_supply/bms/wakeup u:object_r:sysfs_wakeup:s0
+genfscon sysfs /devices/platform/soc/16240000.i2c/i2c-12/12-0055/power_supply/bms_slave/wakeup u:object_r:sysfs_wakeup:s0
 genfscon sysfs /devices/platform/soc/16701000.usb0/wakeup u:object_r:sysfs_wakeup:s0
 genfscon sysfs /devices/platform/soc/1a000000.adspsys/wakeup u:object_r:sysfs_wakeup:s0
 genfscon sysfs /devices/platform/soc/3e400000.mmlsys1-config/wakeup u:object_r:sysfs_wakeup:s0
-genfscon sysfs /sys/devices/platform/soc/120a0000.i2c/i2c-5/5-006c/power_supply/cp_standalone/wakeup(.*)(/.*)? u:object_r:sysfs_wakeup:s0
-genfscon sysfs /sys/devices/platform/soc/13150000.i2c/i2c-3/3-004e/tcpc/type_c_port1/wakeup(.*)(/.*)? u:object_r:sysfs_wakeup:s0
-genfscon sysfs /sys/devices/platform/soc/13150000.i2c/i2c-3/3-0072/power_supply/sc2201/wakeup(.*)(/.*)? u:object_r:sysfs_wakeup:s0
-genfscon sysfs /sys/devices/platform/soc/16200000.i2c/i2c-11/11-0055/power_supply/bms/wakeup(.*)(/.*)? u:object_r:sysfs_wakeup:s0
-genfscon sysfs /sys/devices/platform/soc/16240000.i2c/i2c-12/12-0055/power_supply/bms_slave/wakeup(.*)(/.*)? u:object_r:sysfs_wakeup:s0
 genfscon sysfs /devices/virtual/gpsmdl-agent/gpsmdl-agent/wakeup u:object_r:sysfs_wakeup:s0
 genfscon sysfs /devices/virtual/gpsmdl-aolts/gpsmdl-aolts/wakeup u:object_r:sysfs_wakeup:s0
 genfscon sysfs /devices/virtual/gpsmdl-corr/gpsmdl-corr/wakeup u:object_r:sysfs_wakeup:s0
