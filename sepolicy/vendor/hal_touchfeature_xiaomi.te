@@ -2,6 +2,7 @@ type hal_touchfeature_xiaomi_default_exec, exec_type, file_type, vendor_file_typ
 
 binder_call(hal_touchfeature_xiaomi_default, system_server)
 binder_use(hal_touchfeature_xiaomi_server)
+hal_client_domain(hal_touchfeature_xiaomi_default, hal_fingerprint)
 hal_server_domain(hal_touchfeature_xiaomi_default, hal_touchfeature_xiaomi)
 init_daemon_domain(hal_touchfeature_xiaomi_default)
 unix_socket_connect(hal_touchfeature_xiaomi_default, property, touchreport)
@@ -14,7 +15,6 @@ set_prop(hal_touchfeature_xiaomi_default, vendor_touchfeature_prop)
 
 add_service(hal_touchfeature_xiaomi_server, hal_touchfeature_xiaomi_service)
 binder_call(hal_touchfeature_xiaomi_client, hal_touchfeature_xiaomi_server)
-binder_call(hal_touchfeature_xiaomi_default, hal_fingerprint_default)
 binder_call(hal_touchfeature_xiaomi_default, servicemanager)
 binder_call(hal_touchfeature_xiaomi_default, surfaceflinger)
 binder_call(hal_touchfeature_xiaomi_default, system_app)
@@ -25,7 +25,6 @@ allow hal_touchfeature_xiaomi touchfeature_device:chr_file rw_file_perms;
 allow hal_touchfeature_xiaomi_client hal_touchfeature_xiaomi_service:service_manager find;
 
 allow hal_touchfeature_xiaomi_default fwk_sensor_service:service_manager find;
-allow hal_touchfeature_xiaomi_default hal_fingerprint_service:service_manager find;
 allow hal_touchfeature_xiaomi_default hal_touchfeature_xiaomi_service:service_manager find;
 allow hal_touchfeature_xiaomi_default input_device:chr_file rw_file_perms;
 allow hal_touchfeature_xiaomi_default input_device:dir r_dir_perms;
