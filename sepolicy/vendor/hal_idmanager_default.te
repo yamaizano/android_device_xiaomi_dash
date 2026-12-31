@@ -17,6 +17,7 @@ allow hal_idmanager_default nfc_device:chr_file rw_file_perms;
 allow hal_idmanager_default widevine_drv_device:chr_file rw_file_perms;
 
 allow hal_idmanager_default block_device:dir r_dir_perms;
+allow hal_idmanager_default secinfo_block_device:blk_file rw_file_perms;
 
 # Allow idmanager to read/write Widevine keybox
 allow hal_idmanager_default mnt_vendor_file:dir search;

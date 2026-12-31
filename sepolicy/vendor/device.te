@@ -6,6 +6,8 @@ type vendor_displayfeature_device, dev_type;
 
 # Partitions
 type countrycode_block_device, dev_type;
+type display_dbi_block_device, dev_type;
+type secinfo_block_device, dev_type;
 
 # TouchFeature
 type touchfeature_device, dev_type;
