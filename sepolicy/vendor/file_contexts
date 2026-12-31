@@ -1,6 +1,7 @@
 # Audio
 /data/vendor/audio(/.*)? u:object_r:mtk_audiohal_data_file:s0
 /dev/socket/audio_hw_socket u:object_r:audio_socket:s0
+/dev/socket/vibrator_audio_socket_0 u:object_r:audio_socket:s0
 /dev/elliptic[0-1] u:object_r:sensors_device:s0
 /dev/fs16xx(/.*)? u:object_r:fs16xx_device:s0
 
@@ -50,6 +51,9 @@
 /vendor/bin/init\.esim\.sh    u:object_r:vendor_esim_init_shell_exec:s0
 /vendor/bin/mtkmtb            u:object_r:vendor_mtkmtb_exec:s0
 
+# FIDO
+/odm/bin/fidoca_mitee u:object_r:hal_fidoca_default_exec:s0
+
 # Fingerprint
 /dev/mifp_id u:object_r:fingerprint_device:s0
 /data/vendor/fpc(/.*)? u:object_r:vendor_fingerprint_data_file:s0
@@ -98,6 +102,9 @@
 /dev/block/by-name/display_dbi u:object_r:display_dbi_block_device:s0
 /dev/block/by-name/rescue u:object_r:cache_block_device:s0
 /dev/block/by-name/secinfo u:object_r:secinfo_block_device:s0
+
+# Radio
+/dev/socket/vendor\.bip_ap u:object_r:vendor_bip_socket:s0
 
 # Sensors
 /dev/elliptic0 u:object_r:sensors_device:s0
